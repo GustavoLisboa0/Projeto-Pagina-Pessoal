@@ -232,23 +232,23 @@ const CURIOSIDADES = [
 
 const EXPERIENCIA = [
     {
-        cargo: "AI Engineer — Automação de IA & Dados",
+        cargo: "AI Engineer & Desenvolvedor — Automação de IA & Dados",
         empresa: "Bluelephant AI (PJ)",
-        periodo: "Set/2025 – atual",
-        texto: "Engenharia de prompt, desenho de fluxos e automações de IA e análise de dados para clientes de múltiplos nichos.",
-        stack: ["Prompt Engineering", "n8n", "Python", "Zatten", "GoHighLevel"]
+        periodo: "Mar/2026 – atual",
+        texto: "Engenharia de prompt, desenho de fluxos e automações de IA, análise de dados e desenvolvimento de sistemas para clientes de múltiplos nichos.",
+        stack: ["Prompt Engineering", "n8n", "Python", "JavaScript", "Modelagem de banco de dados", "Zatten", "GoHighLevel"]
     },
     {
         cargo: "Analista de Dados (Freelancer)",
         empresa: "Dwin Brindes",
-        periodo: "Set/2025 – atual",
+        periodo: "Mar/2026 – atual",
         texto: "Suporte em features específicas do projeto de ETL e BI construído durante o período CLT.",
         stack: ["SQL", "ETL", "Power BI"]
     },
     {
         cargo: "Analista de Dados",
         empresa: "Dwin Brindes",
-        periodo: "Mar/2022 – Ago/2025",
+        periodo: "Mar/2022 – Mar/2026",
         texto: "ETL dos dados do ERP e dashboards estratégicos (DRE, financeiro, comercial) para a liderança. Comecei no administrativo liderando a transição de ERP.",
         stack: ["SQL", "ETL", "Power BI", "Python"]
     },
@@ -275,6 +275,6 @@ const HABILIDADES = [
     {
         icone: "code",
         titulo: "Desenvolvimento",
-        itens: ["Python", "TypeScript / JavaScript", "React", "HTML / CSS", "C / C++", "Git", "PostgreSQL", "Máquinas virtuais"]
+        itens: ["Python", "TypeScript / JavaScript", "React", "HTML / CSS", "Git", "PostgreSQL", "Máquinas virtuais"]
     }
 ];

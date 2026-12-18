@@ -128,19 +128,20 @@ const CURIOSIDADES_EN = [
 
 const EXPERIENCIA_EN = [
     {
-        cargo: "AI Engineer — AI & Data Automation",
+        cargo: "AI Engineer & Developer — AI & Data Automation",
         empresa: "Bluelephant AI (contractor)",
-        periodo: "Sep/2025 – present",
-        texto: "Prompt engineering, design of AI flows and automations, and data analysis for clients across many industries."
+        periodo: "Mar/2026 – present",
+        texto: "Prompt engineering, design of AI flows and automations, data analysis and systems development for clients across many industries.",
+        stack: ["Prompt Engineering", "n8n", "Python", "JavaScript", "Database modeling", "Zatten", "GoHighLevel"]
     },
     {
         cargo: "Data Analyst (Freelance)",
-        periodo: "Sep/2025 – present",
+        periodo: "Mar/2026 – present",
         texto: "Support for specific features of the ETL and BI project I built while on staff."
     },
     {
         cargo: "Data Analyst",
-        periodo: "Mar/2022 – Aug/2025",
+        periodo: "Mar/2022 – Mar/2026",
         texto: "ETL of ERP data and strategic dashboards (P&L, financial, sales) for leadership. I started in administration, leading the ERP migration."
     },
     {
@@ -154,5 +155,5 @@ const EXPERIENCIA_EN = [
 const HABILIDADES_EN = [
     { titulo: "AI & Automation", itens: ["Prompt engineering and LLMs", "AI automations", "n8n workflows", "AI CRMs (Zatten, GoHighLevel)", "Automated follow-ups"] },
     { titulo: "Data & BI", itens: ["SQL", "ETL", "Power BI", "Data modeling and dashboards", "Python for analysis"] },
-    { titulo: "Development", itens: ["Python", "TypeScript / JavaScript", "React", "HTML / CSS", "C / C++", "Git", "PostgreSQL", "Virtual machines"] }
+    { titulo: "Development", itens: ["Python", "TypeScript / JavaScript", "React", "HTML / CSS", "Git", "PostgreSQL", "Virtual machines"] }
 ];
